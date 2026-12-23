@@ -1,0 +1,23 @@
+/* Attendance register: ruled paper, blue ink */
+:root { --paper: #f7faff; --card: #fff; --ink: #172554; --rule: #c7d7f5; --safe: #147a4b; --low: #c0263d; }
+* { box-sizing: border-box; }
+body { margin: 0; padding: 24px 16px; color: var(--ink); font: 16px/1.5 system-ui, sans-serif;
+  background: var(--paper) repeating-linear-gradient(transparent 0 31px, var(--rule) 31px 32px); }
+main { max-width: 480px; margin: auto; }
+h1 { font: 700 2.5rem Georgia, serif; margin: 0; }
+p { margin: 8px 0; background: var(--paper); }
+#overall { font-weight: 700; }
+.subject { --status: var(--ink); background: var(--card); border: 1px solid var(--rule);
+  border-left: 6px double var(--status); padding: 16px; margin: 16px 0; }
+.subject[data-state="safe"] { --status: var(--safe); }
+.subject[data-state="low"] { --status: var(--low); }
+.head { display: flex; gap: 8px; }
+.counts { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 12px; }
+input { display: block; width: 100%; min-width: 0; padding: 8px; font: inherit; color: inherit; border: 1px solid #7b8fc0; }
+button { font: inherit; padding: 8px 14px; color: var(--ink); background: var(--card); border: 1px solid var(--ink); cursor: pointer; }
+#add { background: var(--ink); color: #fff; }
+.percent { display: block; margin-top: 12px; font: 700 3rem Georgia, serif; color: var(--status); }
+.meter { position: relative; height: 10px; background: var(--rule); }
+.meter::after { content: ""; position: absolute; left: 75%; top: -4px; bottom: -4px; width: 2px; background: var(--ink); }
+.fill { height: 100%; background: var(--status); }
+.message { background: none; margin-bottom: 0; }
