@@ -22,7 +22,6 @@ Optional tests (needs Node.js): `node test.js`
 | 20 / 40 | 50% | attend 40 in a row |
 | 40 / 40 | 100% | can bunk 13 |
 
-`screenshot.png`
 
 ## How the maths works
 With `a` attended and `t` total:
