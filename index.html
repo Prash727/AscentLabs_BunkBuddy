@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BunkBuddy: 75% attendance calculator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>BunkBuddy</h1>
+    <p>Check where you stand against the 75% attendance line.</p>
+    <p id="overall" hidden></p>
+    <div id="subjects"></div>
+    <button id="add" type="button">Add subject</button>
+  </main>
+
+  <template id="subject-template">
+    <section class="subject">
+      <div class="head">
+        <input class="name" placeholder="Subject name" aria-label="Subject name">
+        <button class="remove" type="button">Remove</button>
+      </div>
+      <div class="counts">
+        <label>Total classes held <input class="total" inputmode="numeric"></label>
+        <label>Classes attended <input class="attended" inputmode="numeric"></label>
+      </div>
+      <output class="percent"></output>
+      <div class="meter"><div class="fill"></div></div>
+      <p class="message" aria-live="polite"></p>
+    </section>
+  </template>
+
+  <script src="math.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
