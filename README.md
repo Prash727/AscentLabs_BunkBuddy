@@ -8,10 +8,10 @@ A 75% attendance calculator. Enter classes held and attended to see, instantly:
 
 Extra: several subjects, each with its own result, an overall percentage, and data saved in your browser.
 
-**Live site:** _add your link_
+**Live site:** https://prash727.github.io/AscentLabs_BunkBuddy/
 
 ## Run it
-Download or clone the repo and open `index.html` in a browser. No install or build step.
+Download or clone the repo and open `https://prash727.github.io/AscentLabs_BunkBuddy/` in a browser. No install or build step.
 
 Optional tests (needs Node.js): `node test.js`
 
